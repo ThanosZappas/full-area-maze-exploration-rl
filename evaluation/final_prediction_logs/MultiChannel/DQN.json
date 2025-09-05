@@ -1,0 +1,7 @@
+{
+    "mean_coverage": 0.9566595339402372,
+    "std_coverage": 0.11607570608219621,
+    "success_rate": 74.2,
+    "mean_success_episode_length": 30.657681940700808,
+    "std_success_episode_length": 4.265932750018365
+}
